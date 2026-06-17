@@ -1,0 +1,11 @@
+{
+  "engine": "llamacpp",
+  "model": "local",
+  "api_key": "not-needed",
+  "api_url": "http://localhost:6060/v1",
+  "source_language": "Finnish",
+  "target_language": "English",
+  "max_tokens": 8000,
+  "wait_time_seconds": 0,
+  "custom_instructions": ""
+}
